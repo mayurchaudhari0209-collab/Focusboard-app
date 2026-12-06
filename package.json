@@ -1,0 +1,15 @@
+{
+  "name": "focusboard",
+  "version": "1.0.0",
+  "description": "FocusBoard - a task board with priorities, due dates, tags and live stats. Built to be deployed on AWS ECS (Fargate) from Amazon ECR.",
+  "main": "app.js",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

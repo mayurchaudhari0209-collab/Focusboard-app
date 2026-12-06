@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and edit.
+aws_region          = "ap-south-1"
+app_name            = "focusboard"
+image_tag           = "latest"
+desired_count       = 1
+allowed_cidr_blocks = ["0.0.0.0/0"] # tighten to ["YOUR.IP.ADDR.ESS/32"] while testing

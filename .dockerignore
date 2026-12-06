@@ -1,0 +1,17 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.github
+.terraform
+*.tfstate
+*.tfstate.*
+terraform
+scripts
+ecs
+Jenkinsfile
+docker-compose.yaml
+README.md
+*.md
+data
+.env

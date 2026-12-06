@@ -1,0 +1,17 @@
+# Run locally:  docker compose up --build
+# Then open:    http://localhost:8000
+services:
+  web:
+    build: .
+    image: focusboard:local
+    ports:
+      - "8000:8000"
+    environment:
+      PORT: "8000"
+      DATA_FILE: /data/tasks.json   # persist tasks across restarts locally
+    volumes:
+      - focusboard-data:/data
+    restart: unless-stopped
+
+volumes:
+  focusboard-data:

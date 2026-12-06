@@ -1,0 +1,15 @@
+node_modules/
+.env
+data/
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+crash.log
+
+# Local deploy output
+.deploy/
